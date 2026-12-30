@@ -1,0 +1,82 @@
+1	GG_Vengefly	1	Giant Buzzer Col;450;450;450
+1	GG_Gruz_Mother	2	Giant Fly;650;945;945
+1	GG_False_Knight	3	False Knight New;260;560;560	Head;40;40;40
+1	GG_Mega_Moss_Charger	4	Mega Moss Charger;480;850;850
+1	GG_Hornet_1	5	Hornet Boss 1;900;1250;1250
+1	GG_Ghost_Gorb	6	Ghost Warrior Slug;650;900;900
+1	GG_Dung_Defender	7	Dung Defender;800;1100;1100
+1	GG_Mage_Knight	8	Mage Knight;750;750;750
+1	GG_Brooding_Mawlek	9	Mawlek Body;1050;1050;1050
+1	GG_Nailmasters	10	Mato;1000;1000;1000	Oro;500;800;800
+2	GG_Ghost_Xero	11	Ghost Warrior Xero;650;650;650
+2	GG_Crystal_Guardian	12	Mega Zombie Beam Miner (1);650;900;900
+2	GG_Soul_Master	13	Mage Lord;600;900;900	Mage Lord Phase2;350;600;600
+2	GG_Oblobbles	14	Mega Fat Bee;450;750;750	Mega Fat Bee (1);450;750;750
+2	GG_Mantis_Lords	15	Mantis Lord;400;500;500	Mantis Lord S1;350;600;600	Mantis Lord S2;350;600;600
+2	GG_Ghost_Marmu	16	Ghost Warrior Marmu;416;416;416
+2	GG_Nosk	43	Mimic Spider;680;750;750
+2	GG_Flukemarm	17	Fluke Mother;500;900;900
+2	GG_Broken_Vessel	18	Infected Knight;700;1000;1000
+2	GG_Painter	20	Sheo Boss;950;1450;1450
+3	GG_Hive_Knight	21	Hive Knight;850;1300;1300
+3	GG_Ghost_Hu	22	Ghost Warrior Hu;600;800;800
+3	GG_Collector	23	Jar Collector;900;1100;1100
+3	GG_God_Tamer	24	Lobster;750;1000;1000
+3	GG_Grimm	25	Grimm Boss;850;1300;1300
+3	GG_Ghost_Galien	19	Ghost Warrior Galien;650;1000;1000
+3	GG_Grey_Prince_Zote	38	Grey Prince;1200;1200;1200
+3	GG_Uumuu	27	Mega Jellyfish GG;350;350;350
+3	GG_Hornet_2	30	Hornet Boss 2;800;1200;1200
+3	GG_Sly	29	Sly Boss;800;1200;1200
+4	GG_Crystal_Guardian_2	31	Zombie Beam Miner Rematch;650;1250;1250
+4	GG_Lost_Kin	32	Lost Kin;1200;1650;1650
+4	GG_Ghost_No_Eyes	33	Ghost Warrior No Eyes;570;570;570
+4	GG_Traitor_Lord	34	Mantis Traitor Lord;800;1300;1300
+4	GG_White_Defender	35	White Defender;1600;1600;1600
+4	GG_Failed_Champion	39	False Knight Dream;360;600;600	Head;60;60;60
+4	GG_Ghost_Markoth	37	Ghost Warrior Markoth;650;650;650
+4	GG_Watcher_Knights	26	Black Knight 1;350;600;600	Black Knight 2;350;600;600	Black Knight 3;350;600;600	Black Knight 4;350;600;600	Black Knight 5;350;600;600	Black Knight 6;350;600;600
+4	GG_Soul_Tyrant	36	Dream Mage Lord;900;1200;1200	Dream Mage Lord Phase2;350;650;650
+4	GG_Hollow_Knight	41	HK Prime;1600;1850;1850
+5	GG_Vengefly_V	1	Giant Buzzer Col;190;430;430	Giant Buzzer Col (1);450;735;735
+5	GG_Gruz_Mother_V	2	Giant Fly;650;945;945
+5	GG_False_Knight	3	False Knight New;260;560;560	Head;40;40;40
+5	GG_Mega_Moss_Charger	4	Mega Moss Charger;480;850;850
+5	GG_Hornet_1	5	Hornet Boss 1;900;1250;1250
+5	GG_Ghost_Gorb_V	6	Ghost Warrior Slug;650;1000;1000
+5	GG_Dung_Defender	7	Dung Defender;800;1100;1100
+5	GG_Mage_Knight_V	8	Mage Knight;750;1000;1000
+5	GG_Brooding_Mawlek_V	9	Mawlek Body;750;1050;1050
+5	GG_Nailmasters	10	Mato;1000;1000;1000	Oro;500;800;800
+5	GG_Ghost_Xero_V	11	Ghost Warrior Xero;650;900;900
+5	GG_Crystal_Guardian	12	Mega Zombie Beam Miner (1);650;900;900
+5	GG_Soul_Master	13	Mage Lord;600;900;900	Mage Lord Phase2;350;600;600
+5	GG_Oblobbles	14	Mega Fat Bee;450;750;750	Mega Fat Bee (1);450;750;750
+5	GG_Mantis_Lords_V	15	Mantis Lord;500;600;600	Mantis Lord S1;750;950;950	Mantis Lord S2;750;950;950	Mantis Lord S3;750;950;950
+5	GG_Ghost_Marmu_V	16	Ghost Warrior Marmu;416;600;600
+5	GG_Flukemarm	17	Fluke Mother;500;900;900
+5	GG_Broken_Vessel	18	Infected Knight;700;1000;1000
+5	GG_Ghost_Galien	19	Ghost Warrior Galien;650;1000;1000
+5	GG_Painter	20	Sheo Boss;950;1450;1450
+5	GG_Hive_Knight	21	Hive Knight;850;1300;1300
+5	GG_Ghost_Hu	22	Ghost Warrior Hu;600;800;800
+5	GG_Collector_V	23	Jar Collector;900;1200;1200
+5	GG_God_Tamer	24	Lobster;750;1000;1000
+5	GG_Grimm	25	Grimm Boss;850;1300;1300
+5	GG_Watcher_Knights	26	Black Knight 1;350;600;600	Black Knight 2;350;600;600	Black Knight 3;350;600;600	Black Knight 4;350;600;600	Black Knight 5;350;600;600	Black Knight 6;350;600;600
+5	GG_Uumuu_V	27	Mega Jellyfish GG;350;700;700
+5	GG_Nosk_Hornet	28	Hornet Nosk;750;1050;1050
+5	GG_Sly	29	Sly Boss;800;1200;1200
+5	GG_Hornet_2	30	Hornet Boss 2;800;1200;1200
+5	GG_Crystal_Guardian_2	31	Zombie Beam Miner Rematch;650;1250;1250
+5	GG_Lost_Kin	32	Lost Kin;1200;1650;1650
+5	GG_Ghost_No_Eyes_V	33	Ghost Warrior No Eyes;570;800;800
+5	GG_Traitor_Lord	34	Mantis Traitor Lord;800;1300;1300
+5	GG_White_Defender	35	White Defender;1600;1600;1600
+5	GG_Soul_Tyrant	36	Dream Mage Lord;900;1200;1200	Dream Mage Lord Phase2;350;650;650
+5	GG_Ghost_Markoth_V	37	Ghost Warrior Markoth;650;950;950
+5	GG_Grey_Prince_Zote	38	Grey Prince;1200;1200;1200
+5	GG_Failed_Champion	39	False Knight Dream;360;600;600	Head;60;60;60
+5	GG_Grimm_Nightmare	40	Nightmare Grimm Boss;1250;1650;1650
+5	GG_Hollow_Knight	41	HK Prime;1600;1850;1850
+5	GG_Radiance	42	Absolute Radiance;3000;3000;3000
